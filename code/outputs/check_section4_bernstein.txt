@@ -1,0 +1,40 @@
+$ python3 check_section4_bernstein.py
+OK   J^T S J = 151^2 W
+  det J = -151 ; leading minors of W: [8, 23, 74] ; leading minors of S: [6873, 8139957, 38471534474]
+  151^2 l^T S^-1 l = 37949/7400 < 25/4: True
+OK   norm nondecreasing, chart largest=z0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   budget, chart largest=z0  [boxes 21, leaves 11 (by condition: [7, 4]), depth 6]
+OK   norm nondecreasing, chart largest=z2  [>=0 on box; boxes 7, leaves 4, depth 2]
+OK   budget, chart largest=z2  [boxes 39, leaves 20 (by condition: [20, 0]), depth 8]
+OK   norm nondecreasing, chart largest=z3  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   budget, chart largest=z3  [boxes 21, leaves 11 (by condition: [6, 5]), depth 5]
+OK   clock polynomial P = C0 + L g + A g^2
+  30*D <= 30*2*(7/3)^2 = 980/3 ; 8*30*98/9 = 7840/3 <= 2700
+  Psi range: -293/30 136/21 ; 2700*(max-min) = 306990/7 <= 94320: True
+OK   gain at R >= p1 p2  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   D*gain at R >= f  [>=0 on box; boxes 1, leaves 1, depth 0]
+  a cap: 53/117
+  -theta2 = f*( z0*z3 - z0 - 2*z3 + 6 ) + 2*z0*z3 + 7*z0 - 3*z3
+  v^T S v at (x,-U,W): 6817*U_**2 - 23980*U_*W_ - 12444*U_*x_ + 27507*W_**2 + 24730*W_*x_ + 6873*x_**2
+  vertex values / U^2: [6817, 182408/49, 324901/196, 1944101/196]
+OK   W>=0 exit: even (9/10)u <= (3/5) U
+  v^T S v at (x,-U,-w) minus value at x=0: -x_*(12444*U_ + 24730*w_ - 6873*x_)
+  at x=0: 6817*U_**2 + 23980*U_*w_ + 27507*w_**2 ; (151*10/9)^2 = 2280100/81 28149.382716049382
+  15/(28-14/3) = 9/14 ; 21/(28-14/3) = 9/10
+OK   R 14 chart z1: F >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   R 14 chart z1: lower endpoint  [boxes 5, leaves 3 (by condition: [2, 0, 0, 0, 1]), depth 2]
+OK   R 14 chart z1: upper endpoint  [boxes 5, leaves 3 (by condition: [2, 0, 0, 0, 1]), depth 2]
+OK   R 14 chart z2: F >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   R 14 chart z2: lower endpoint  [boxes 1, leaves 1 (by condition: [1, 0, 0, 0, 0]), depth 0]
+OK   R 14 chart z2: upper endpoint  [boxes 1, leaves 1 (by condition: [1, 0, 0, 0, 0]), depth 0]
+OK   R 14 chart z3: F >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   R 14 chart z3: lower endpoint  [boxes 1, leaves 1 (by condition: [1, 0, 0, 0, 0]), depth 0]
+OK   R 14 chart z3: upper endpoint  [boxes 1, leaves 1 (by condition: [1, 0, 0, 0, 0]), depth 0]
+OK   R 15 chart z0: F >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   R 15 chart z0: Phi >= (9/10)u  [boxes 1, leaves 1 (by condition: [1, 0, 0, 0, 0, 0]), depth 0]
+OK   R 15 chart z1: F >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   R 15 chart z1: Phi >= (9/10)u  [boxes 7, leaves 4 (by condition: [3, 0, 0, 0, 0, 1]), depth 3]
+OK   R 15 chart z2: F >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   R 15 chart z2: Phi >= (9/10)u  [boxes 1, leaves 1 (by condition: [1, 0, 0, 0, 0, 0]), depth 0]
+OK   R 15 chart z3: F >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   R 15 chart z3: Phi >= (9/10)u  [boxes 1, leaves 1 (by condition: [1, 0, 0, 0, 0, 0]), depth 0]

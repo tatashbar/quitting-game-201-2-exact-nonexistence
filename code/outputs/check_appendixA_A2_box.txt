@@ -1,0 +1,14 @@
+$ python3 check_appendixA_A2_box.py
+player 0, q = 3/5: {1}: 2, {2}: -1/5, {1,2}: 2/5, {3}: -6/5, {1,3}: 8/5, {2,3}: 4, {1,2,3}: -6/5  min = -6/5
+player 1, q = 0: {0}: -2, {2}: -1, {0,2}: 1, {3}: 3, {0,3}: 4, {2,3}: 2, {0,2,3}: 4  min = -2
+player 2, q = 2/3: {0}: -5/3, {1}: -1, {0,1}: -7/3, {3}: -1, {0,3}: -7/3, {1,3}: 10/3, {0,1,3}: -5/3  min = -7/3
+player 3, q = 2/7: {0}: 3/7, {1}: -8/7, {0,1}: -8/7, {2}: -1/7, {0,2}: 4/7, {1,2}: -6/7, {0,1,2}: -6/7  min = -8/7
+player 0: best constant on denominators <= 60: floor -6/5 at q = 3/5
+player 1: best constant on denominators <= 60: floor -2 at q = 0
+player 2: best constant on denominators <= 60: floor -7/3 at q = 2/3
+player 3: best constant on denominators <= 60: floor -8/7 at q = 2/7
+player 0 continues, opponents W quit:  {1}: -1, {2}: -2, {1,2}: -2, {3}: 3, {1,3}: -2, {2,3}: 4, {1,2,3}: -3  max = 4
+player 1 continues, opponents W quit:  {0}: -2, {2}: -1, {0,2}: 1, {3}: 3, {0,3}: 4, {2,3}: 2, {0,2,3}: 4  max = 4
+player 2 continues, opponents W quit:  {0}: 3, {1}: 3, {0,1}: -3, {3}: -3, {0,3}: -1, {1,3}: 2, {0,1,3}: -1  max = 3
+player 3 continues, opponents W quit:  {0}: -1, {1}: -2, {0,1}: 0, {2}: 1, {0,2}: 0, {1,2}: 0, {0,1,2}: -2  max = 1
+ALL CHECKS PASSED

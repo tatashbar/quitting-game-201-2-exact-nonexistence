@@ -1,0 +1,16 @@
+$ python3 check_section4_cone_positivity.py
+theta0 6*z1*z3 + 5*z1 - 7*z3 | theta2 -z0*z1*z3 + z0*z1 - 2*z0*z3 - 7*z0 + 2*z1*z3 - 6*z1 + 3*z3 | theta3 -4*z0*z1 + 5*z0 + 3*z1
+alpha0 4*(z1*z3 + z1 - z3) | alpha3 -4*z0*z1 + 4*z0 + z1 | alpha2 -2*z0*z1*z3 - 2*z0*z1 - 3*z0*z3 - 4*z0 + 4*z1*z3 - 3*z1
+input cond numerator (<=0): -4*z0*z1/5 + 4*z0 + 21*z1/5 + z3*(-4*z0*z1/5 + 4*z0/5 + 21*z1/5 - 16/5)
+M1 = 4*z0*z1/5 - 4*z0/5 - 21*z1/5 + 16/5 ; L1 = -4*z0*z1/5 + 4*z0 + 21*z1/5  (h >= L1/M1 when M1>0)
+o1 = 4*z0*z1 - 5*z0 - 7*z1 + z3*(28/5 - 24*z1/5)
+o2 = -17*z0*z1/7 - 19*z0/7 - 24*z1/7 + z3*(-z0*z1 - 2*z0 + 2*z1 + 3)
+o1 coefficient of h: -4*(6*z1 - 7)/5
+o1 numerator at h=L1/M1: 16*z0**2*z1**2/5 - 36*z0**2*z1/5 + 4*z0**2 - 464*z0*z1**2/25 + 393*z0*z1/25 + 32*z0/5 + 231*z1**2/25 + 28*z1/25
+OK   o1 numerator >= 0 on a<=1/5,f<=1/3  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   o1 h-coefficient >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+o2 coefficient of h: -z0*z1 - 2*z0 + 2*z1 + 3
+o2 numerator at h=L1/M1: -8*z0**2*z1**2/7 - 92*z0**2*z1/35 - 204*z0**2/35 + 58*z0*z1**2/35 + 25*z0*z1/7 + 116*z0/35 + 114*z1**2/5 + 57*z1/35
+OK   o2 numerator >= 0 on a<=1/5,f<=1/3  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   o2 h-coefficient >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   M1 > 0  [>0 on box; boxes 1, leaves 1, depth 0]

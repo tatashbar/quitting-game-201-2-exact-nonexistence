@@ -1,0 +1,30 @@
+$ node cover_support0_alt.js
+{
+  "arithmetic": "outward dyadic BigInt",
+  "denominatorPowerOfTwo": 40,
+  "netDomain": [
+    "0<=rho<=57/280",
+    "0<=g<=1/9"
+  ],
+  "n": 14995,
+  "leaves": 7498,
+  "stats": {
+    "sign3": 318,
+    "root2": 10,
+    "gate0": 15,
+    "floors3": 49,
+    "root3": 479,
+    "sign4": 1052,
+    "floors4": 383,
+    "root4": 3271,
+    "sign5": 3568,
+    "sign6": 2010,
+    "root5": 1658,
+    "long6": 549,
+    "floors5": 1318,
+    "root6": 304,
+    "floors6": 11
+  },
+  "open": 0,
+  "unresolved": 0
+}

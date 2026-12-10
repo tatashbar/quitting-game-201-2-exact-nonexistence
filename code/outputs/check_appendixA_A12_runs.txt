@@ -1,0 +1,99 @@
+$ python3 check_appendixA_A12_runs.py
+table of appendix_polys agrees with the JSON table of the package: True
+ok    {0,2}: Q_0 = p_2
+ok    {0,2}: Q_2 = -4 p_0
+ok    {0,2}: Q_3 = 4p_0 - (3-p_0)p_2
+ok    {0,2}: H_0 = 3b
+ok    {0,2}: H_2 = -7a
+ok    {0,2}: H_1 = -2a(1-b)
+ok    {0,2}: H_3 = 5a-4b+2ab
+ok    {0,2}: B_3 = -a+b, D_3 = (1+a)(1+b)
+ok    {0,2}: B_1 = -2a-b+ab, D_1 = (1+a)(1+b)
+ok    {0,2}->{0,2}: a' = 7a/(4-7a), b' = 3b/(1-3b)
+ok    {0,2}->{0,2}: b'/a' = (b/a)(12-21a)/(7-21b)
+ok    ratio grows: (23/47)(1/3) < 5/21
+ok    24/47 < 18/31 and 24/47 < 30/47
+ok    b <= 4/21 from 3b <= 4/7
+ok    {0,2,3}: H_0 = 3b-7c
+ok    {0,2,3}: H_2 = -(7+2c)a+3c
+ok    {0,2,3}: H_3 = 5a-(4-2a)b
+ok    {0,2,3}: Q_0 = p_2-(4-7p_2)p_3
+ok    {0,2,3}: Q_2 = -p_0(4-p_3)
+ok    {0,2,3}: Q_3 = 4p_0-(3-p_0)p_2
+ok    P(x) = (4-x)(1+7x)(Phi(x)-W)
+ok    p_0, p_2 from U, V
+ok    W_low - Phi(0) = b(5-13a/4) - 2a
+ok    W_low - Phi(4/7) = 48/35-(41/10)a-(11/5)b+(31/40)ab
+ok    lower bound 463/2940 at a = 19/98, b = 4/21 (dropping the ab term)
+ok    P(0) = 4(Phi(0)-W), P(4/7) = (120/7)(Phi(4/7)-W)
+ok    a <= 19/98 from 7a <= 19/14
+ok    2/(5-13a/4) <= 24/47 at a = 1/3
+ok    19(28+15c)(1+c) - 14(7+9c)(4+3c) = (4-3c)(35+31c)
+ok    {0,1,3}: Q_0 = 4(S-C+SC)
+ok    {0,1,3}: Q_1 = -(4A+2C-9AC)
+ok    {0,1,3}: Q_2 = -4A-3S+5AS+C(A+7S-8AS)
+ok    {0,1,3}: Q_3 = 4A+S-9AS
+ok    -Q_2 = 4A - AC + S(3-5A-7C+8AC)
+ok    3(1+C) - (3-5A-7C+8AC) = 5A+10C-8AC
+ok    5A+10C-8AC >= 0 on the box (corners)
+ok    (1+C)(-Q_2 - 3m/2) at S = C/(1+C) equals A(-2+11C/2+41C^2/2) - 10C^2
+ok    at A = 1/2 the residual is -1+11C/4+C^2/4
+ok    -1+11C/4+C^2/4 at C = 2/7 is -19/98
+ok    (1+C)(3m/2 + 3beta + Q_2) = -[residual] + beta(5A+10C-8AC)
+ok    7a <= 3a(1-b)+(9/4)b  <=>  b(9-12a) >= 16a
+ok    16/(9-12a) >= 16/9 and 9-12a >= 5 for a <= 1/3
+ok    L + Q_2 = C(A+7S-8AS), and A+7S-8AS = A(1-S)+7S(1-A)
+ok    Q_3 - (2/7)L = (S + A(20-53S))/7
+ok    20 - 53/4 > 0
+ok    27/7 - (3/2)(16/9) + (33/14)(1/3) = 83/42 < 2
+ok    (1+a)(1+b)[(5/7)4p_0 - p_2/2] + a - b = (27/7)a-(3/2)b+(33/14)ab
+ok    bound - [(5/7)7a - (1/2)3b] = a(-8/7+(33/14)b)
+ok    -8/7 + (33/14)(4/21) = -34/49
+ok    entry: W - (5/7)U + (6/5)V = (2a-2/5)b - c((10/7)a + 219/35)
+ok    entry: 2(1+3c)/7 - 2/5 = -4/35 + (6/7)c
+ok    entry: (6/7)(4/3) - 219/35 = -179/35
+ok    {1,3}: Q_1 = -2C, Q_3 = S
+ok    {1,3}: Q_2 = -(3-7C)S
+ok    {1,3}: Q_0 = 4(1+C)S - 4C
+ok    (28/3)a(1+C) - 4C = (28/3)a - C(4 - (28/3)a)
+ok    (28/3)a - a(4-(28/3)a) = (16/3)a + (28/3)a^2
+ok    4 - (28/3)(1/3) > 0
+ok    a <= 3/14 from 7a/3 <= 1/2
+ok    3/2 - (33/14)(3/14) = 195/196
+ok    27/7 - (195/196)(16/9) = 307/147 < 7/3
+ok    {0,1}: Q_0 = 4S, Q_1 = -4A
+ok    {0,1}: Q_2 = -(4A+3S-5AS), Q_3 = 4A+S-9AS
+ok    7a <= 2a(1-b)+(9/4)b  <=>  b(9-8a) >= 20a
+ok    (4A+S-9AS) - (4A+3S-5AS)/3 = (A/3)(8-22S)
+ok    8 - 22/4 > 0
+ok    27/7 - (3/2)(20/9) + (33/14)(1/3) = 55/42 < 7/3
+ok    b <= 1/3 from 3b/4 <= 1/4
+ok    rewards of player 0 for {1}, {3}, {1,3} are -1, 3, -2
+ok    Q_0 <= 2 at the corners of [0,1/2]x[0,4/7]x[0,4/7]
+ok    {0,1}: H_0 = 5s, H_1 = -2a
+ok    {0,1}: H_2 = -7a-6s+as, H_3 = 5a+3s-4as
+ok    {0,1}->{0,1}: a' = a/(2-a), s' = 5s/(4-5s)
+ok    {0,1}->{0,1}: a'/s' = (a/s)(4-5s)/(10-5a)
+ok    3 D l(Y) = (-5b-16c+7bc) + a(-2b-13c+13bc) at {0,2,3}
+ok    D_3(1+c) = D_0(1+a) = D_2(1+b) = (1+a)(1+b)(1+c) at s = 0
+ok    7bc <= (28/3)c: -16 + 28/3 < 0;  20bc <= (80/3)c: -29 + 80/3 < 0
+ok    value at a = 1: -7b-29c+20bc
+ok    l(X) lower bound at {0,1}: H_3 + (4/3)5s + H_2 = -2a + (11/3)s - 3as
+ok    11/(6+9s) at s = 4/35 is 385/246
+ok    385/246 < 5/2 and 385/246 > 1
+ok    X_1(u) at Y_1 = -p_2': -(1+a')(1+b')b'/(1+b') + 2a'+b'-a'b' = 2a'(1-b')
+ok    (7(5/2)+6)/4 = 47/8
+ok    5 (3/4)/(47/8) = 30/47
+ok    ratio grows: (17/47)(1/3) < 5/21
+ok    3b/4 < a(1-b)/2 gives b/a < (2/3)(1-b); 2/3 < 20/9
+ok    Phi(0) = 7a-9b+(21/4)ab at U = 7a, V = 3b
+ok    Phi(4/7) = (91/10)a-(9/5)b-48/35+(49/40)ab
+ok    (1+C)(-Q_2 - 3m/2) = E + beta K at S = (beta+C)/(1+C)
+ok    3(1+C) - K = 5A(1-C) + C(10-3A)
+ok    S = (beta+C)/(1+C) solves 3b = 4(S-C+SC) with beta = 3b/4
+ok    4(S-C+SC) = 4S - 4C(1-S)
+ok    (27/7 - 8/3 + 11/14) = 83/42; (27/7 - 10/3 + 11/14) = 55/42
+ok    7/3 = 343/147
+ok    (20/7)(7a/4) - (1/2)(3b) = 5a - (3/2)b
+ok    one-date relations at {0,2} and {0,1} from the table (21 exact samples)
+all 96 checks passed

@@ -1,0 +1,9 @@
+$ python3 cover_two_023_dates.py 13
+system (C1), box 0<=a<=21/136, 0<=beta<=71/77, 0<=gamma<=5/7
+boxes examined: 117  discarded (leaves): 59  cut: 58  largest number of cuts on a branch: 12
+   discarded by (C1.1) : 9
+   discarded by (C1.2) : 1
+   discarded by (C1.3) : 20
+   discarded by (C1.4) : 4
+   discarded by (C1.7) : 25
+COVER COMPLETE: no box left

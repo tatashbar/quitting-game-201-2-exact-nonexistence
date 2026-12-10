@@ -1,0 +1,43 @@
+$ python3 check_section4_cone_successions.py
+OK   beta3 at g=0
+OK   alpha3 at g=0
+OK   theta2 at g=0
+r2 on sets without 2: {1: 3, 2: 3, 3: -3, 8: -3, 9: -1, 10: 2, 11: -1}
+support 3 alpha3 = -4*z0*z1 + 4*z0 + z1
+support 9 alpha3 = 4*z0
+support 10 alpha3 = z1
+support 11 alpha3 = -4*z0*z1 + 4*z0 + z1
+support 5 alpha2 = -4*z0
+support 7 alpha2 = -2*z0*z1 - 4*z0 - 3*z1
+support 13 alpha2 = -z0*(3*z3 + 4)
+support 14 alpha2 = z1*(4*z3 - 3)
+support 15 alpha2 = -2*z0*z1*z3 - 2*z0*z1 - 3*z0*z3 - 4*z0 + 4*z1*z3 - 3*z1
+E15 = 38*z0*z1/7 + 4*z0/7 + 15*z1/7 + z2*(2*z0*z1*z3/7 + 2*z0*z1/7 + 9*z0*z3/7 + 16*z0/7 - 10*z1*z3/7 + 39*z1/7 + 18*z3/7 + 18/7) + z3*(38*z0*z1/7 - 3*z0/7 - 34*z1/7)
+OK   E15 >= 0 on caps (h<=2/5)  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   E15 - (2a/7+f/7+2af) >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   {0,3}: Q0, Q3
+OK   {0,3}: thetas
+OK   {1,3}: alpha0
+OK   {1,3}: beta0
+OK   {1,3}: alpha3, theta3, theta1, theta2
+OK   {1,3}: alpha2, alpha1
+receiver {0,1,3}: M = z0*z1/5 - z0/5 - 101*z1/20 + 4 ; L = -z0*z1/5 + 21*z0/5 + 101*z1/20
+OK   M > 0  [>0 on box; boxes 1, leaves 1, depth 0]
+O1 numerator: 4*z0**2*z1**2/5 - 9*z0**2*z1/5 + z0**2 - 516*z0*z1**2/25 + 2137*z0*z1/100 + 88*z0/25 + 1111*z1**2/100 + 7*z1/25
+OK   receiver {0,1,3} O1 numerator >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   receiver {0,1,3} O1 h-coefficient >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+O2 numerator: -2*z0**2*z1**2/7 - 27*z0**2*z1/7 - 55*z0**2/7 + 429*z0*z1**2/70 + 333*z0*z1/140 + 61*z0/35 + 1919*z1**2/70 + 201*z1/140
+OK   receiver {0,1,3} O2 numerator >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   receiver {0,1,3} O2 h-coefficient >= 0  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   13->9 rearrangement
+OK   R at a=W/5
+OK   C at a=W/5
+OK   e bound
+Q2 at {0,3} = -z0*(3*z3 + 4)/((z0 + 1)*(z3 + 1))
+OK   {0,1}: Q0,Q2,Q3 in probabilities
+OK   13: U-W
+OK   13->C: 7h bound
+OK   {0,1,3}: Q2 in probabilities
+a bound at 13->C: 2887/5880 0.4909863945578231 < 4/7: True
+7*(7/3) - 3*(5/2) = 53/6  and (4/5)(53/6) = 106/15
+13 Q1 (prob): -13*s_*u*zq + 8*s_*u - s_*zq - s_ + 9*u*zq - 4*u - 2*zq

@@ -1,0 +1,26 @@
+$ python3 check_section4_propA_propB.py
+lambda = 4*z0*z1*z2*z3 + z0*z1*z2 + 2*z0*z1*z3 + 7*z0*z1 - 3*z0*z2*z3 + 3*z0*z2 - 7*z0*z3 + 3*z1*z2*z3 + 4*z1*z2 - z1*z3 - z1 + z2*z3
+OK   D*Y_i = Y_i' + beta_i + w_i alpha_i  => lambda
+OK   beta1 at {0,2,3}
+OK   theta1
+OK   EEC quadratic
+OK   7/4 growth numerator
+F numerator: -2*z0**2*z1**2*z2 - z0**2*z1**2 - 2*z0**2*z1*z2 + 5*z0**2*z1 + 6*z0**2 - 2*z0*z1**2*z2 + 3*z0*z1**2 - 2*z0*z1*z2 + 7*z0*z1 + 2*z0 + 4*z1**2 + z1
+OK   T'-T >= a+2f+2afg at {0,2},{0,1,2}  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   clock at {0,2},{0,1,2}  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   clock at {0,1}  [>=0 on box; boxes 1, leaves 1, depth 0]
+OK   gate identity
+gate constants: 1854/5341 26/105 101/120
+OK   lambda at h=0
+OK   lambda at {0,1}
+OK   lambda at {0,2,3}
+OK   lambda at g=0
+K = 19952/6405 3.1150663544106165
+OK   (8)
+  at 8/7: 16/245
+  a = 1/5 : g <= 0.22434866697401415 ; g/a <= 1.1217433348700707 ; h/a < 0.3615488322871515
+  a = 2/7 : g <= 0.331922043569759 ; g/a <= 1.1617271524941566 ; h/a < 0.4347273927064009
+  a = 1/2 : g <= 0.6376885706980312 ; g/a <= 1.2753771413960624 ; h/a < 0.8800282286520819
+  (7-(3-2/5)(28/61))/5 = 1771/1525 > 8/7: True
+  h/a bound at a=2/7 <= 28/61: True ; at a=1/2 < 1: True
+  box: g/a at a=1/5 <= 7/6: True ; h/a <= 2/5: True

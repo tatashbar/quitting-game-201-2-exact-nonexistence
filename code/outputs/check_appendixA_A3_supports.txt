@@ -1,0 +1,182 @@
+$ python3 check_appendixA_A3_supports.py
+=== 0. the polynomials of Section A.1 ===
+OK    A0
+OK    A1
+OK    A2
+OK    A3
+OK    H0
+OK    H1
+OK    H2
+OK    H3
+=== 1. Lemma signs ===
+OK    (i) A1 at a=0
+OK    (i) A1 at a=1
+      A1(a=1) at the corners of [0,4/3]^2: [-4, -8/3, -4/3, -128/9]
+OK    (i) corners are -4, -8/3, -4/3, -128/9, all negative
+OK    (i) A1 is affine in a
+OK    (i) A1(a=1) is bilinear in b,c
+OK    (ii) A0 at c=0
+OK    (ii) Q0 at support {0,3}
+OK    (iii) A2 regrouped
+OK    (iii) Q2 at p0=p1=0
+OK    (iii) 3 - 4c > 0 at c = 2/5
+OK    (iv) Q3 at p2=0
+OK    (iv) corners of 4p0+p1-9p0p1 on [0,1/2]^2 are 0, 1/2, 2, 1/4
+OK    (iv) Q3 at support {2,3}
+=== 2. supports {2,3} and {3} ===
+OK    {2,3}: H2 = 3c
+OK    {2,3}: H3 = -4b
+OK    {3}: H3 = 0 (b=0)
+OK    r_2({3}) = -3
+=== 3. formulas at {0,2} and {0,2,3} ===
+OK    {0,2}: Y0 = p2
+OK    {0,2}: Y2 = -4 p0
+OK    {0,2}: X0 = 3b
+OK    {0,2}: X2 = -7a
+OK    {0,2}: D1 = (1+a)(1+b)
+OK    {0,2}: B1 = -2a-b+ab
+OK    {0,2}: H3 = 5a-4b+2ab
+OK    {0,2}: Q3 = 4p0-(3-p0)p2
+OK    {0,2,3}: Q0 = p2 - p3(4-7p2)
+OK    {0,2,3}: -Q2 = p0(4-p3)
+OK    {0,2,3}: Q3 = 4p0-(3-p0)p2
+OK    {0,2,3}: H0 = 3b-7c
+OK    {0,2,3}: H2 = -(7+2c)a+3c
+OK    {0,2,3}: H3 = 5a-(4-2a)b
+OK    {0,2,3}: A0 = b-4c+4bc
+OK    {0,2,3}: A2 = -a(4+3c)
+OK    {0,2,3}: B1
+OK    {0,2,3}: N = F_1 in probabilities
+OK    19/14 identity
+OK    a/(1+a) at a=(7+9c)/(21+6c)
+OK    X2 >= -7/3 iff a <= (7+9c)/(21+6c)
+OK    quadratic: (4-t)(1+7t)(F(t)-W) = C + G t + K t^2
+OK    K >= 4 when W >= -8/7
+=== 4. the trap at {0,2} ===
+OK    2a+b-ab = a(2-b)+b
+OK    trap: H3 - F(0) = -2a+5b-(13/4)ab
+OK    trap: -2a+5b-(13/4)ab = b(5-13a/4) - 2a
+OK    trap: (24/47)(5 - 13/12) = 2
+OK    trap: H3 - F(4/7)
+      48/35 - (41/10)(19/98) - (11/5)(4/21) = 463/2940
+OK    trap: that constant is 463/2940 > 0
+OK    trap: (4-4/7)(1+7*4/7) = 120/7
+OK    trap: P(0) = 4(F(0)-W)
+OK    trap: successor odds a' = 7a/(4-7a) from 4a'/(1+a') = 7a
+OK    trap: successor odds b' = 3b/(1-3b) from b'/(1+b') = 3b
+OK    trap: (b'/a')/(b/a) = (12-21a)/(7-21b)
+OK    trap: 21*(23/47)*(1/3) < 5
+OK    trap: a <= 1/3 from -7a >= -7/3; 19/98 = (19/14)/7; 4/21 = (4/7)/3
+=== 5. supports {1} and {2} ===
+OK    {1}: H0 = 5s
+OK    {1}: H1 = 0
+OK    {1}: H2 = -6s
+OK    {1}: H3 = 3s
+OK    {2}: H0 = 3b
+OK    {2}: H1 = 0
+OK    {2}: H2 = 0
+OK    {2}: H3 = -4b
+OK    r_0({1}) = -1, r_0({2}) = -2
+OK    {1}->{0,2,3}: 4p0 - (3/2)p0 = (5/2)p0
+OK    {1}->{0,2,3}: 3 - 1/2 = 5/2
+OK    {1}->{0,2}: 3(1+a)(1+b)[b/(1+b) - (10/3) a/(1+a)] = 3b - 10a - 7ab
+OK    10/3 > 24/47
+=== 6. support {1,2} ===
+OK    {1,2}: H0 = 5s+3b+4sb
+OK    {1,2}: H1 = 0
+OK    {1,2}: H2 = -6s
+OK    {1,2}: H3 = 3s-4b-3sb
+OK    {1,2}: L of the thresholds = (11s+7sb)/3
+OK    {0,2,3}: 3 D L(Y) = (-5b-16c+7bc) + a(-2b-13c+13bc)
+OK    {0,2,3}: at a=1: -7b-29c+20bc
+OK    7*(4/3) - 16 = -20/3 and 20*(4/3) - 29 = -7/3
+=== 7. support {0}: the exit ===
+OK    {0}: H1 = -2 zeta
+OK    {0}: H2 = -7 zeta
+OK    {0}: H3 = 5 zeta
+OK    {0}: H0 = 0
+OK    r_3({0}) = -1
+OK    exit: A0 <= 0 gives 4c(1-s) - 4s = -A0 + b + 2sb + 4bc
+OK    exit {1,3},{1,2,3}: A1 at a=0 plus 2c(1+b) = -b-2bc
+OK    exit {1,3},{1,2,3}: A3 at a=0 = s - 3b - 3sb
+OK    exit {0,1,3}: A0 at b=0 is 4s - 4c(1-s)
+OK    exit {0,1,3}: Q1 = -4p0-2p3+9p0p3
+OK    exit {0,1,3}: 2Q3+5Q1
+OK    exit {0,1,3}: 45/6 - 8 < 0
+OK    exit {0,1,3} (second route): Q1+Q3 at p3=s, p1=s/(1+s)
+OK    full: A0 = 0 reads 4c(1-s-b) = 4s+b+2sb
+OK    full: H1 = -2a(1-b) - c(5+a+6b+8ab)
+OK    full: 8/(13+6b) from c = 2/(5+6b) in 4c/(1+4c)
+OK    full: 6b^2+13b-8 = (2b-1)(3b+8)
+OK    full: G = K0 + a K1
+OK    full: D-weights: 2Y3+5Y1 = G / prod(1+odds)
+OK    full: dK1/ds
+OK    full: K1 at s=0
+OK    full: -4 + 3/2 + 6/5 < 0
+OK    full: bound of K0: [-11b + 2(1+c)s - 10c] - K0 = 6bc+6sb(1+c)+5sb+10sc+20bc(1+s)
+OK    full: -8 + 2*(2/5) = -36/5
+OK    full: (-11b-(36/5)c) + (-12+19b+23c-16bc)
+OK    full: -12 + 8/2 + (79/5)(2/5) = -42/25
+=== 8. the first {0,2,3} date after {0} ===
+OK    first: A0 = 0 iff b = 4c/(1+4c)
+OK    first: Y3 = [4a+(24a-12)c]/((1+a)(1+8c))
+OK    first: -Y2 = a(4+3c)/((1+a)(1+c))
+OK    first: (7Y3+5Y2)(1+a)(1+8c)(1+c) = a(8+21c+48c^2) - 84c(1+c)
+OK    first: c-polynomial
+      56-1545c-1743c^2-72c^3 at c=1/25: -134272/15625
+OK    first: that value is negative
+OK    first: 3*84(1+c) - 29(8+21c+48c^2) = 20-357c-1392c^2
+      20-357c-1392c^2 at c=1/25: 2183/625
+OK    first: that value is 2183/625 > 0
+OK    first: X0 = c(5-28c)/(1+4c)
+OK    first: 5(1+4c)[-(2/5)(1+c)A3 - B1] = 29c-76c^2+a(2-56c-208c^2)
+OK    first: D1 Y3 = (1+c) A3 at s=0
+OK    first: at a=1: 2-27c-284c^2
+OK    first: 2-27/25-284/625 = 291/625
+OK    first: W - U/2 = (3/2)a + (3/2-a)c - (4-2a)b
+OK    first: with b replaced by 4c: (3/2)a - (29/2-7a)c
+OK    first: (3/2)(29/3) = 29/2
+OK    first: (19/14)/(20/3) = 57/280
+OK    first: 7 - 3/9 = 20/3
+OK    first: 12-105c-432c^2 = 84(1+c) - 9(8+21c+48c^2)
+=== 9. from {0,2,3} to {0,2} ===
+OK    transfer: Q3 at {0,2} with p0=U/4, p2=V is U - 3V + UV/4
+OK    transfer: W+3V-U = -2a+(5+2a)b-(18+2a)c
+OK    transfer: 3[2a+(18+2a)c]/(5+2a) - 7c = [6a+(19-8a)c]/(5+2a)
+OK    transfer: V/(1-V) at V=6a/(5+2a) is 6a/(5-4a)
+OK    transfer: odds of player 0: p0 = U/4 gives a' = U/(4-U)
+OK    transfer: branch a<=1/7: 6(4-7a)/(7(5-4a))
+OK    transfer: d/da (4-7a)/(5-4a) = -19/(5-4a)^2
+OK    transfer: branch values at a=1/7 are 18/31
+OK    transfer: 18/31 > 24/47
+OK    transfer: U - 7a = -(3-2a)c
+=== 10. the second {0,2,3} date ===
+OK    second: W - U/2 = p0(2+p3/2) - (3-p0)p2
+OK    second: 28(4-t)(1+7t) * bound = 76-641t+469t^2
+      76-641t+469t^2 at 3/20 and 4/7: -3839/400 -960/7
+OK    second: values -3839/400 and -6720/49
+OK    second: (19/14)/(4-3/20) = 190/539 < 9/25
+OK    second: (2+3/40)/(3-9/25) = 2075/2640
+OK    second: (41/80)(2075/2640) = 85075/211200
+OK    second: 1 + 7*(3/20) = 41/20, and (41/20)/4 = 41/80
+      -2 + 3(34/25)(85075/211200) + (11/25)(2075/2640) = -1127/105600
+OK    second: that bound equals -56350/5280000 = -1127/105600 < 0
+OK    second: N = -2p0 - p2(1-4p0) + 3p3(1+p0) - 3p0p2p3
+OK    second: 4*(9/25) - 1 = 11/25 and 1 + 9/25 = 34/25
+OK    second: (3/20)/(1-3/20) = 3/17 < 5/28
+OK    second: (20/17)(85075/211200) < 1
+OK    second: Y = F + (1-h)X for inactive player 1: D1*Y1 = B1 + X1 in probabilities
+OK    second: 1/D1 = (1-p0)(1-p2)(1-p3)
+OK    second: V = (1+7t)p2 - 4t
+OK    second: 12c/(1+4c) - 7c = c(5-28c)/(1+4c)
+=== 11. the recursion used in the cover ===
+OK    cover: bound of t: (5/4)*((7/6)U - W)/(5/2) = ((7/6)U - W)/2
+OK    cover: 4/(4 - 4/7) = 7/6
+OK    cover: (4p0 - W) = (3-p0) p2 when W = 4p0-(3-p0)p2
+OK    cover: P(rho r)/rho = [4u-(12-U)v-4w] + G r + (K rho) r^2
+OK    cover: q_1/rho
+OK    cover: V_1/rho
+OK    cover: gate divided by rho
+
+identities and exact comparisons passed: 160 ; failed: 0
+ALL OK

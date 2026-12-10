@@ -1,0 +1,32 @@
+$ python3 check_appendixA_A10_limit.py
+table agrees with the JSON file of the appendix: True
+
+1. constants
+PASS  1 - rho = 187/196
+PASS  rho = (1/2)^2 (3/7)^2
+PASS  anchor: (rho/2)/rho = 1/2
+PASS  anchor interval inside (0,1)
+
+2. one date: Y = F + (1-h) X  equals  p_i Q_i + (1-p_i) N_i,  N_i = beta + w X_i; bounds (bq)
+PASS  total expectation at one date (300 random dates, 4 players)
+PASS  |beta| <= 4(1-w) and |Q_i| <= 4(1-w)
+
+3. survival along a chain: prod (1-h) = (1-theta_t)/(1-theta_1) when theta_{t+1}-theta_t = (1-theta_t) h
+PASS  telescoping survival and 1-b >= rho (1-a)
+
+4. payoff of the plan 'quit at date u' and of 'never quit' against independent opponents: formula (pure)
+PASS  g_u = sum_{r<u} P_r beta_r + P_u Q_i(u), g_inf = sum P_r beta_r - P_inf (12 x 4 x 5 cases, brute force)
+PASS  mixtures of plans
+
+5. unrolling: Y(t) = beta_t + w_t Y(t+1) gives Y(1) = sum_{r<u} P_r beta_r + P_u Y(u)
+PASS  unrolled recursion (50 sequences of 25 dates, 4 players)
+
+6. shortest consecutive intervals of hazard >= C: (blockhaz), sum p1p2 >= M_{1,2}(I), inequality (quant)
+PASS  every h <= 187/196 under the caps; C <= hazard of I_j < C + h(v_j) <= C + 187/196 < C + 1
+PASS  sum over I of p1 p2 >= M_{1,2}(I)  (0 < S_I <= 1)
+PASS  number k of complete intervals up to T exceeds (sum h - C)/(C + 187/196), every T
+
+7. supports named in the last remark (Theorem 2 (a) of the paper): no one contains both 1 and 2
+PASS  players 1 and 2 never together
+
+14 checks pass, 0 fail

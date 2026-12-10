@@ -1,0 +1,34 @@
+$ python3 check_section4_rows_cone.py
+OK   theta0
+OK   theta1
+OK   theta2
+OK   theta3
+OK   theta3 no 2
+OK   -theta1 at c=2/5
+OK   -theta1 form
+OK   alpha3 no2
+OK   beta3 no2
+OK   beta2
+OK   theta2 lower
+OK   alpha2
+OK   alpha0
+OK   alpha3
+OK   alpha1
+OK   13 next0
+OK   13 next2
+OK   13 next3
+OK   9 beta2
+OK   10 beta0
+OK   10 beta2
+OK   11 next0
+M1 = 4*z0*z1/5 - 4*z0/5 - 21*z1/5 + 16/5
+L1 = -4*z0*z1/5 + 4*z0 + 21*z1/5
+P1 = 16*z0**2*z1**2 - 36*z0**2*z1 + 20*z0**2 - 464*z0*z1**2/5 + 393*z0*z1/5 + 32*z0 + 231*z1**2/5 + 28*z1/5
+B2 = 31*z0*z1/7 - 17*z0/7 - 20*z1/7 + 3
+R2 = -3*z0*z1 + 15*z0/7 + 9*z1/7
+P2 = -8*z0**2*z1**2/7 + 544*z0**2*z1/35 - 8*z0**2 + 254*z0*z1**2/35 - 22*z0*z1/5 + 36*z0/7 - 33*z1**2/5 + 297*z1/35
+T1 = -2*z0**2*z1**2 - 27*z0**2*z1 - 55*z0**2 + 429*z0*z1**2/10 + 333*z0*z1/20 + 61*z0/5 + 1919*z1**2/10 + 201*z1/20
+T2 = 4*z0**2*z1**2 - 9*z0**2*z1 + 5*z0**2 - 516*z0*z1**2/5 + 2137*z0*z1/20 + 88*z0/5 + 1111*z1**2/20 + 7*z1/5
+M = z0*z1/5 - z0/5 - 101*z1/20 + 4
+OK   11: -alpha2+beta2
+OK   10: -alpha2+beta2

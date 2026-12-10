@@ -1,0 +1,73 @@
+$ python3 check_seed_interval.py payoffs_201_2.json
+R(d-) = 1.579804528632e-28   R(d+) = -9.460663610822e-29
+OK   R(d-) > 0 > R(d+)
+d- = 0.002928440495313853725719494637235015068203389
+d+ = 0.002928440495313853725719494719953076323506156
+d+ - d- = 8.271806125530e-29
+OK   0 < d- < d+ < 3/1000
+  q    in [0.0081226889315, 0.0081226889315]
+  o0   in [0.00080041570833, 0.00080041570833]
+  o1   in [0.00408545986212, 0.00408545986212]
+  o3   in [0.00292844049531, 0.00292844049531]
+  z    in [0.0245676219454, 0.0245676219454]
+  c0   in [0.00464331030314, 0.00464331030314]
+  t    in [0.0090178644572, 0.0090178644572]
+  w    in [0.00723865160851, 0.00723865160851]
+  F0   in [0.0100393382954, 0.0100393382954]
+  S    in [0.993407588148, 0.993407588148]
+  A    in [0.00997315484258, 0.00997315484258]
+  v    in [0.0461440740872, 0.0461440740872]
+  x2   in [0.0701373269219, 0.0701373269219]
+  H2   in [-0.0213078470424, -0.0213078470424]
+  c2   in [0.0754306310163, 0.0754306310163]
+  F2   in [0.0772782759541, 0.0772782759541]
+  B2   in [0.0767688257318, 0.0767688257318]
+  R    in [-7.84338021331e-27, 7.90675403007e-27]
+  th0  in [0.0153813580291, 0.0153813580291]
+  th2  in [0.0405730485607, 0.0405730485607]
+  th3  in [0.0249511192033, 0.0249511192033]
+OK   E > 0
+OK   0 < q < 1/100
+OK   odds at the {0,1,3} date positive and below 1/100
+OK   0 < t < 1/100 and 0 < w < 1/100
+OK   player 2 at the {0,1,3} date: x2 - H2 > 9/100
+OK   F0 > 0 and F2 > 0
+OK   A > 0, B2 > 0, A < 1/3
+  A - 7w/6 - 47tw/130 in [0.00150446108843, 0.00150446108843]    B2 - 97tw/390 in [0.0767525901257, 0.0767525901257]
+OK   A - 7w/6 - 47tw/130 > 3/2000
+OK   B2 - 97tw/390 > 3/40
+OK   v > 0, z > 0
+OK   3z - v > 0
+OK   3 - 3v - 4z > 0
+OK   0 < theta_j < 1/20
+  sum theta_j/(1-theta_j) in [0.0835000841838, 0.0835000841838]
+OK   sum theta_j/(1-theta_j) < 1/11
+  1 - prod_{j != 0}(1-p_j) at the {0,1,3} date in [0.00697684600964, 0.00697684600964]
+OK     > 1/300
+  1 - prod_{j != 1}(1-p_j) at the {0,1,3} date in [0.00371733007081, 0.00371733007081]
+OK     > 1/300
+  1 - prod_{j != 2}(1-p_j) at the {0,1,3} date in [0.00777104165416, 0.00777104165416]
+OK     > 1/300
+  1 - prod_{j != 3}(1-p_j) at the {0,1,3} date in [0.00486535819192, 0.00486535819192]
+OK     > 1/300
+  R on the bracket in [-7.843380213311e-27, 7.906754030066e-27]
+OK   |R| < 10^-24 on the bracket
+OK   Z in [-4,4]^4 (indeed in [-1/10, 1/10]^4)
+OK   X in [-4,4]^4 (indeed in [-1/10, 1/10]^4)
+OK   C in [-4,4]^4 (indeed in [-1/10, 1/10]^4)
+OK   B in [-4,4]^4 (indeed in [-1/10, 1/10]^4)
+simplest fraction in the bracket: 217549662233/74288571880196  R = 5.134520311781e-29
+OK   cycle from the table, delta=0.002928440495.., N=1, h=1/2, period 7, steps [1, 1, 1]
+OK   cycle from the table, delta=0.002928440495.., N=3, h=1/50, period 12, steps [1, 3, 2]
+OK   cycle from the table, delta=0.002928440495.., N=8, h=1/100, period 21, steps [2, 5, 3]
+OK   cycle from the table, delta=0.002928440495.., N=1, h=1/2, period 7, steps [1, 1, 1]
+OK   cycle from the table, delta=0.002928440495.., N=3, h=1/50, period 12, steps [1, 3, 2]
+OK   cycle from the table, delta=0.002928440495.., N=8, h=1/100, period 21, steps [2, 5, 3]
+OK   cycle from the table, delta=0.002928440495.., N=1, h=1/2, period 7, steps [1, 1, 1]
+OK   cycle from the table, delta=0.002928440495.., N=3, h=1/50, period 12, steps [1, 3, 2]
+OK   cycle from the table, delta=0.002928440495.., N=8, h=1/100, period 21, steps [2, 5, 3]
+OK   cycle from the table, delta=0.002928440495.., N=1, h=1/2, period 7, steps [1, 1, 1]
+OK   cycle from the table, delta=0.002928440495.., N=3, h=1/50, period 12, steps [1, 3, 2]
+OK   cycle from the table, delta=0.002928440495.., N=8, h=1/100, period 21, steps [2, 5, 3]
+OK   200 dates of the {1,3} run: equalities, slacks, decay, distance to B
+ALL OK

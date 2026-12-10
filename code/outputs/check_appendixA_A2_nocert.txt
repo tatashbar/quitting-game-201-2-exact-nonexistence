@@ -1,0 +1,16 @@
+$ python3 check_appendixA_A2_nocert.py
+(1) E_i from the table = E_i read off H_i: 228 polynomials, all equal
+(2) excluded by the strict sign of one E_i: 61  not excluded this way: 4 ['m011', '1mm0', '1mmm', '11mm']
+(3) steps of the text and number of patterns each excludes:
+     A                        18
+     B                        12
+     C                         6
+     D                         2
+     C={2}                     8
+     C={3},{0,3}: E_0=-7       3
+     C={3}: E_2=3              2
+     C={2,3}                   2
+     C={0,1}                   4
+     C={0}                     8
+(4) z3: systems without solution: 65 of 65
+ALL CHECKS PASSED

@@ -1,0 +1,13 @@
+$ python3 check_payoff_table.py ../paper/game201.tex payoffs_201_2.json
+table rows compared: 16; entries compared: 128 ; mismatches: 0
+raw entries in [-3,5]; own solo raw: [1, 1, 1, 1]
+max |normalized|: 4
+r_0,r_1 at {0,1,2}: 2 3 ; raw of player 0 at {0,1}: 5
+largest reward in a pair for a member: 4
+player 0 quit: 5/2 + 0 kappa; continue: -2 ; difference: 9/2 + 0 kappa
+player 1 quit: -1/2 + 1/4 kappa; continue: 7/4 ; difference: -9/4 + 1/4 kappa
+player 2 quit: -2 + 0 kappa; continue: -2 ; difference: 0 + 0 kappa
+player 3 quit: -1 + 0 kappa; continue: -1 ; difference: 0 + 0 kappa
+det of normalized singleton vectors: 3
+3x3 minors of the difference vectors: [Fraction(9, 1), Fraction(-30, 1), Fraction(38, 1), Fraction(-51, 1)]
+z_j: [0.015381358029074787, 0.040573048560670184, 0.024951119203275248] sum of odds: 0.08350008418376281 < 1/10: True

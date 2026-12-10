@@ -1,0 +1,44 @@
+$ python3 check_threshold_text.py payoffs_201_2.json
+OK   H_0 as printed
+OK   H_1^kappa as printed
+OK   H_2 as printed
+OK   H_3 as printed
+OK   (1) Gamma minus {0} = (1,): E_0 has positive coefficients
+OK   (1) Gamma minus {0} = (1, 2): E_0 has positive coefficients
+OK   (1) Gamma minus {0} = (1, 3): E_0 has positive coefficients
+OK   (1) Gamma minus {0} = (1, 2, 3): E_0 has positive coefficients
+OK   (3) Gamma minus {3} = (0, 2): E_3 has positive coefficients
+OK   (3) Gamma minus {3} = (0, 1, 2): E_3 has positive coefficients
+OK   (4) Gamma minus {2} = (0, 3): E_2 has negative coefficients
+OK   (4) Gamma minus {2} = (0, 1, 3): E_2 has negative coefficients
+OK   (2) Gamma minus {1} = {0,3}, b = 0: E_1 = -1
+OK   (2) Gamma = {2,3}: E_0 = 3s
+OK   (2) Gamma = {3}: E_1
+OK   (2) Gamma = {3}: E_2
+OK   (2) E_1 at kappa = 9 equals -5 - a - b(6 - a)
+OK   (2) d E_1 / d kappa = ab >= 0
+OK   (2) root of E_2: 2(2+s) - (3+2s) = 1, so the root is below 2
+OK   Gamma = {2}: E_0 = 3 + 4s + 3sc
+OK   Gamma = {3}, {0,3}: E_0 = -7 + 6s + 3sb
+OK   Gamma = {0,3}: E_0 (same row)
+OK   Gamma = {3}: E_2 = 3 - 2a + 2s - as
+OK   Gamma = {2,3}: E_2 = 3 - 2a + 2s - as
+OK   Gamma = {2,3}: E_3 = -4 + 2a - 3s + 4as
+OK   Gamma = {0,1}: E_1
+OK   Gamma = {0,1}: E_2 = 1 - c
+OK   Gamma = {0,1}: E_3 = -4 + 4b
+OK   Gamma = {0,1}: E_1 at b = c = 1 is kappa - 9
+OK   Gamma = {0}: E_1 = 2(b-1) - c(1 + (8-kappa) b)
+OK   Gamma = {0}: E_3 = 5 + 2b + 4s(b-1)
+OK   Gamma = {0}: 1 + (8-kappa) b - (1 - b) = (9 - kappa) b
+OK   identity of lem:caps (iii) with kappa
+OK   Q_1^kappa at the corner (1/2, 4/7, 4/7)
+OK   (S2) -H_1^kappa at c = 2/5
+OK   (S2) d(-H_1^kappa)/dc
+OK   Step 4: (14 + 32c)/(35 + 12c) at c = 2/5 is 134/199
+OK   value after a {0,2,3}-date
+OK   its bracket is positive on a <= 1, b <= 4/3, c >= 0
+OK   coefficient of asbc in lambda is 4 - kappa
+OK   lambda depends on kappa only through -kappa asbc
+OK   2 + 3a - s(2 - a) at s = 1 is 4a
+ALL OK

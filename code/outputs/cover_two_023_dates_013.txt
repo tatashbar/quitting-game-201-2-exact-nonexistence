@@ -1,0 +1,12 @@
+$ python3 cover_two_023_dates.py 013
+system (C2), box 0<=a<=17/57, 0<=beta<=205/204, 0<=gamma<=3/4, 0<=delta<=5
+boxes examined: 20535  discarded (leaves): 10268  cut: 10267  largest number of cuts on a branch: 24
+   discarded by (C2.1) : 626
+   discarded by (C2.2) q_0 : 1068
+   discarded by (C2.2) q_1 : 66
+   discarded by (C2.2) q_3 : 392
+   discarded by (C2.3) : 5342
+   discarded by (C2.4) : 38
+   discarded by (C2.5/6): quadratic has no positive zero : 78
+   discarded by (C2.7) : 2658
+COVER COMPLETE: no box left

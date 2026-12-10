@@ -1,0 +1,69 @@
+$ python3 check_seed_identities.py payoffs_201_2.json
+H_0 = 3*o1*o2*o3 + 4*o1*o2 + 6*o1*o3 + 5*o1 + 3*o2 - 7*o3
+H_1 = -8*o0*o2*o3 + 2*o0*o2 - o0*o3 - 2*o0 - 6*o2*o3 - 5*o3
+H_2 = -o0*o1*o3 + o0*o1 - 2*o0*o3 - 7*o0 + 2*o1*o3 - 6*o1 + 3*o3
+H_3 = 4*o0*o1*o2 - 4*o0*o1 + 2*o0*o2 + 5*o0 - 3*o1*o2 + 3*o1 - 4*o2
+OK   H0
+OK   H1
+OK   H2
+OK   H3
+OK   quit-minus-continue identity, player 0
+OK   quit-minus-continue identity, player 1
+OK   quit-minus-continue identity, player 2
+OK   quit-minus-continue identity, player 3
+only player 0: absorbed reward [0, -2*r, 3*r, -r] survival 1 - r
+OK   only 0: thresholds
+OK   T1
+OK   T2
+OK   T3
+OK   T0
+OK   X (S3)
+OK   joint survival 1-q
+OK   first only-0 date: player 1 exactly at threshold
+OK   first only-0 date: player 3 exactly at threshold
+first only-0 date: player 2 slack T2+7q/(2-q) = 2*(q*v - 5*q - v)/(q - 2)
+second only-0 date: slacks [-q/(q - 1), (2*q*v - 7*q - 2*v)/(2*(q - 1)), -q/(2*(q - 1))]
+merged date: player 3 slack z - 5q/(1-q) = 2*q/(q - 1)
+OK   H0 = 0
+OK   H1 = -2q
+OK   H3 = 2q
+H2 on {0,1,3} = -a*b*d + a*b - 2*a*d - 7*a + 2*b*d - 6*b + 3*d
+OK   H2 formula
+OK   b from H0=0
+OK   a from H1=-2q
+third equation numerator: -12*d**2*qq + 11*d**2 - 30*d*qq - 83*d + 30*qq
+OK   quadratic (12q-11)d^2+(83+30q)d-30q, up to sign
+OK   c0
+OK   -t
+OK   w
+OK   c2
+absorbed reward of player 0, 1, 3 at {0,1,3} (times (1+a)(1+b)(1+d)): [4*a*b*d + 4*a*b - 4*a*d - 2*b*d - b + 3*d, 3*a*b*d - 4*a*b + 4*a*d - 2*a - 2*b*d + 3*d, -4*a*b*d + 4*a*d - a + b*d - 2*b]
+H on {1,3}: [6*z1*z3 + 5*z1 - 7*z3, -5*z3, 2*z1*z3 - 6*z1 + 3*z3, 3*z1]
+odds: [{z1: w/3, z3: t/5}]
+OK   survival 15/((3+w)(5+t))
+OK   t' (S7)
+OK   w' (S7)
+OK   c0' (S8)
+OK   c2' (S8)
+OK   inactive 0 threshold (S9)
+OK   inactive 2 threshold (S9)
+OK   F0' = s F0
+OK   F2' = s F2
+OK   t_n closed form step
+OK   w_n closed form step
+OK   S_n closed form step
+OK   G_0,n
+OK   G_2,n
+solo columns M_j: [[Fraction(0, 1), Fraction(-2, 1), Fraction(3, 1), Fraction(-1, 1)], [Fraction(-1, 1), Fraction(0, 1), Fraction(3, 1), Fraction(-2, 1)], [Fraction(-2, 1), Fraction(-1, 1), Fraction(0, 1), Fraction(1, 1)], [Fraction(3, 1), Fraction(3, 1), Fraction(-3, 1), Fraction(0, 1)]]
+OK   survival of the player-0 stretch
+OK   end of player-0 stretch
+OK   survival of the player-2 stretch
+OK   end of player-2 stretch
+OK   survival of the player-3 stretch
+OK   end of player-3 stretch (S15)
+OK   product of survivals
+player-3 stretch: survival at which coordinate 0 would vanish minus u3 = -(v - 3*zz)/(3*(2*v + 3*zz - 3))
+OK   v (S16)
+joining payoffs r_i({i,j}) by actor j: {0: {1: Fraction(-4, 1), 2: Fraction(-4, 1), 3: Fraction(4, 1)}, 1: {0: Fraction(4, 1), 2: Fraction(-3, 1), 3: Fraction(1, 1)}, 2: {0: Fraction(1, 1), 1: Fraction(-1, 1), 3: Fraction(-3, 1)}, 3: {0: Fraction(-4, 1), 1: Fraction(-2, 1), 2: Fraction(0, 1)}}
+max |r| = 4
+ALL OK

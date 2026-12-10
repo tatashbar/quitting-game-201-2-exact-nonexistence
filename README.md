@@ -1,0 +1,67 @@
+# Game 201/2: Exact Nonexistence and the Unattained Zero-Regret Infimum
+
+Tohid Atashbar. Version v1.0, 10 December 2026. Not yet peer reviewed.
+
+
+## What this is
+
+A paper (`paper/game201.pdf`, with its LaTeX source) and the programs for its computer-assisted steps, with
+their saved outputs (`code/` and `code/outputs/`).
+
+## Summary
+
+In an undiscounted quitting game each player chooses at every date whether to continue or to quit, and the game
+ends as soon as somebody quits. Solan (2001) showed that a three-player game of this kind can have no exact Nash
+equilibrium although it has approximate equilibria of every precision (Solan 1999). The paper studies one
+four-player game, given by a table of integer payoffs and labelled 201/2, which has neither the cyclic nor the
+tournament structure of the games treated in the two companion papers
+(https://github.com/tatashbar/quitting-games-nonexistence-certificate and
+https://github.com/tatashbar/tournament-quitting-games-logarithmic-period). Earlier notes in the public repository elazarg/UniformEquilibrium (folder math/exports,
+17 and 18 November 2026) state the absence of exact equilibrium for other four-player tables and, for some
+of them, periods of order log(1/epsilon); game 201/2 is not among those tables, and the proofs of the notes were not
+verified here. It proves three results.
+
+1. The game has no exact Nash equilibrium in independent strategies. The proof covers all strategies and
+   assumes neither stationarity nor periodicity.
+2. For every integer N >= 1 and every h in (0,1) an explicit periodic profile, with period at most
+   N + 6 + 1/(10h), has regret at most 4h + 40 (2/5)^N at every phase, against arbitrary unilateral deviations,
+   including never quitting. So the infimum of the regret over all profiles is zero, and it is not attained.
+3. If the reward of player 1 when all four players quit together is raised by kappa >= 0 and nothing else is
+   changed, an exact equilibrium exists if and only if kappa >= 9. At and above the threshold there is an exact
+   equilibrium in which players 0 and 1 quit at the opening date and players 2 and 3 quit there with probability 1/2.
+
+Limits. The results are about one payoff table and about one of its entries; no other game is classified, and
+nothing is claimed for a decrease of that entry. They concern exact equilibria and regret in independent
+strategies, without correlation and without public signals. The proof of the first result, and with it the
+nonexistence part of the third, is computer-assisted: several steps are finite computations in exact rational
+arithmetic or in interval arithmetic with rational endpoints, among them covers in which 14,995, 20,535, 3,843
+and 117 boxes are examined; these cannot be checked by hand. The bound of the second result also rests on a
+computation (Lemma 6.2 of the paper): the location of one root of a polynomial of degree 13 and the
+verification of finitely many strict inequalities on an interval around it, both in exact rational arithmetic. The existence of approximate equilibria is not the contribution: subject
+to a finite verification described in the paper, which rests on the output of a solver, the game is an escape
+game in the sense of Simon (2007), for which approximate equilibria are known to exist. What is proved is the
+explicit periodic profile, its period and the bound on its regret; the period is of order 1/epsilon for regret
+epsilon and is not claimed to be the smallest possible. No positive lower bound on regret is claimed.
+
+## How to run
+
+Python 3.11 was used for the saved outputs; any Python 3.8 or later should do. `code/README.md` gives the command of each program, the statement of the paper that it
+supports and what it needs beyond the standard library. The saved outputs are in `code/outputs/`,
+one file `<program>.txt` for each program, `<program>` being the name of the program without its
+extension, or `<program>_<argument>.txt` for the two programs that are run twice, with different arguments
+(`cover_support0.py` with 40 and 64, `cover_two_023_dates.py` with 13 and 013). To rebuild the paper: `pdflatex game201.tex`, three times, in `paper/`; the
+reference list is written out in the source, so no bibliography program is needed.
+
+## How this work was carried out
+
+The modeling work in this paper was carried out by the author with the use of two AI systems, Claude Fable 5.2
+(Anthropic) and Astra 6.2 (OpenAI), inside his own AI modeling tool, Economic Modeling Studio ("The Studio"),
+https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance;
+see the section of that name in the paper. The author is responsible for the content and for any errors.
+
+The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive
+Board, or IMF management.
+
+## Licence
+
+Paper, saved outputs and text: CC BY 4.0. Programs: MIT License. See `LICENSE`.

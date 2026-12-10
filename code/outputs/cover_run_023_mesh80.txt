@@ -1,0 +1,2 @@
+$ python3 cover_run_023_mesh80.py
+{"data": [[4, 1345, 16, {"input": 123, "removed_at_1": 13, "removed_at_2": 178, "removed_at_3": 209, "terminal": 150}], [5, 4121, 22, {"input": 321, "removed_at_1": 14, "removed_at_2": 211, "removed_at_3": 567, "removed_at_4": 804, "terminal": 144}]], "mesh_bits": 80, "status": "PASS physical-2-root covers"}

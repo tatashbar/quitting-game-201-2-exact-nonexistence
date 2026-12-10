@@ -1,0 +1,5 @@
+$ python3 cover_support0.py 40
+precision 2^-40
+boxes examined: 14995 ; split: 7497 ; rejected: 7498 {'gate': 15, 'bounds': 1761, 'step': 5722} ; open: 0 ; largest depth: 19
+by rule and index: {'bounds3': 49, 'bounds4': 383, 'bounds5': 1318, 'bounds6': 11, 'gate0': 15, 'long6': 549, 'sign3': 318, 'sign4': 1052, 'sign5': 3568, 'sign6': 2010, 'step2': 10, 'step3': 479, 'step4': 3271, 'step5': 1658, 'step6': 304}
+2*rejected == boxes+1: True

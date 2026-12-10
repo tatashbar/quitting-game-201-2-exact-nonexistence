@@ -1,0 +1,66 @@
+$ python3 check_appendixA_A5_A7_clock.py
+== 0. table ==
+OK    table of appendix_polys.py agrees with the JSON file of the package
+OK    r_i({i}) = 0 and |r_i(S)| <= 4
+== 1. the matrix of the rewards r_i({j}) and its principal minors (Proposition f2:prop:dust) ==
+M = [[0, -1, -2, 3], [-2, 0, -1, 3], [3, 3, 0, -3], [-1, -2, 1, 0]]
+OK    M as printed
+minors: {(0, 1): -2, (0, 2): 6, (0, 3): 3, (1, 2): 3, (1, 3): 6, (2, 3): 3, (0, 1, 2): 15, (0, 1, 3): 15, (0, 2, 3): 3, (1, 2, 3): 3, (0, 1, 2, 3): 3}
+OK    pairs  {0,1},{0,2},{0,3},{1,2},{1,3},{2,3}: -2, 6, 3, 3, 6, 3
+OK    triples {0,1,2},{0,1,3},{0,2,3},{1,2,3}: 15, 15, 3, 3
+OK    full: 3
+OK    all eleven principal minors of size >= 2 are nonzero
+== 2. one date: Y = F + (1-h) X, and the increments of W (Lemma f2:c:lem:clock) ==
+OK    p_i Q_i + (1-p_i) N_i = F_i + (1-h) X_i  (all i, symbolic)
+OK    S(1-h) X - S Y = -S F  and  slope = -F/h on a cell of width S h
+OK    (L1): b - a = (1-a) h and 1 - b = (1-a)(1-h) for a = 1-S, b = 1-S(1-h)
+OK    (L3): (1-b) X - (1-a) Y = -(1-a) F
+OK    sum over nonempty S of q_S(p) = h(p)
+OK    sum_{i<j} p_i p_j - Pr(at least two quit) is multiaffine and >= 0 at the 16 corners of [0,1]^4
+OK    d/dtau (alpha + beta tau)/(1 - tau) = (alpha + beta)/(1 - tau)^2  (monotone coordinates of V on a cell)
+OK    d/dh [h/(1-h) + log(1-h)] = h/(1-h)^2 >= 0, value 0 at h = 0   (so -log(1-h) <= h/(1-h))
+OK    rho = 9/196 = (1/2)^2 (3/7)^2
+== 3. polynomials of the table as printed in Section A.1 (f2:eq:H, f2:eq:Q) ==
+OK    H_0 = 5s+3b-7c+4sb+6sc+3sbc
+OK    H_1 = 2a(b-1) - c(5+a+6b+8ab)
+OK    H_2 = -7a-6s+as + c(3-2a+2s-as)
+OK    H_3 = (5-4s)a+3s - b(4-2a+3s-4as)
+OK    Q_2 = -[(4-p3)p0 + (3-7p3)p1 + (-5+8p3)p0p1]
+OK    Q_3 = 4p0+p1-3p2-9p0p1+p0p2-p1p2+9p0p1p2
+== 4. Lemma f2:lem:sign1 ==
+OK    (cited, f2:b:lem:cur1) Q_1 multiaffine; corner values on p0<=1/2, p2,p3<=4/7: 0 at the origin, < 0 elsewhere
+OK    (cited, f2:b:lem:q0) Q_0 multiaffine; corner values on p1<=1/2, p2,p3<=4/7 are <= 2  (max 2)
+OK    odds c <= 2/5 means p3 <= 2/7; odds 1, 4/3 mean p = 1/2, 4/7
+OK    a = 0: H_1 = -c(5+6b)
+OK    support in {1,2} (a = c = 0): H_1 = 0 and H_2 = -6s
+OK    2a(4/3 - 1) = 2a/3 and 5+a+6b+8ab - 11 = a + 6(b-1) + 8ab   (so c <= (2a/3)/11 = 2a/33 for 1<=b<=4/3)
+OK    H_0 = 3b - 7c + s(5+4b+6c+3bc)
+OK    3 - 7(2/33) = 85/33 > 2
+OK    H_2 = -6a - 6s + 5c - a(1-s) - c(2(1-s) + 2a + as)
+OK    -6a + 5(2a/33) = -(188/33) a
+OK    Q_2 = 0 when p_0 = p_1 = 0  (r_2({2}) = r_2({2,3}) = 0)
+== 5. Lemma f2:lem:closed and Corollary f2:cor:reduce ==
+OK    p_2 = 0: Q_3 = 4p0 + p1 - 9p0p1
+   corner values of 4p0+p1-9p0p1 on [0,1/2]^2: [((0, 0), 0), ((0, 1/2), 1/2), ((1/2, 0), 2), ((1/2, 1/2), 1/4)]
+OK    4p0+p1-9p0p1 is multiaffine and >= 0 at the four corners of [0,1/2]^2 (0, 2, 1/2, 1/4)
+OK    -Q_2 - (17/14)p0 - p1 = (2/7-p3)p0 + (2-7p3)p1 + 5p0(1/2-p1) + 8p0p1p3
+OK    p_1 = 0: -Q_2 = (4-p3) p0, and 4 - 4/7 = 24/7
+OK    p_0 = p_1 = 0: Q_3 = -3 p2
+OK    a = s = 0: H_2 = 3c, H_3 = -4b, B_3 = b, D_3 = 1+b
+OK    -4b = (4/3)(1+b) * (-3b/(1+b))
+OK    (1+b)y - b - (4/3)y = b*y - (b + y/3)
+OK    p_2 <= odds b:  b - b/(1+b) = b^2/(1+b)
+OK    17/14 = 26/7 - 5/2
+== 6. constants of Lemma f2:lem:pin / f2:lem:lift ==
+OK    Y_i >= -4h and X_i >= Y_i - 8h give X_i >= -12h; 1/2 over 12 is 1/24
+== 7. exact clock identities on random chains of dates (not equilibria; identities only) ==
+OK    60 random chains (exact fractions): slope = -F/h, |slope| <= 4, sum q_S = h, multi-quit density <= 6h, (L1), |Q_i| <= 4h, |X-Y| <= 8h
+== 8. z3 (nonlinear real arithmetic): second route to the two signs used in Lemma f2:lem:sign1 (ii) ==
+OK    z3: no (a,s,b,c) with 0<a<=1, 0<=s<=1, 0<=b,c<=4/3, H_1>=0 and H_0 <= 2  (result: unsat)
+OK    z3: no (a,s,b,c) with 0<a<=1, 0<=s<=1, 0<=b,c<=4/3, H_1>=0 and H_2 >= 0  (result: unsat)
+OK    z3: no (a,s,b,c) with 0<a<=1, 0<=s<=1, 0<=b,c<=4/3, H_1>=0 and b < 1  (result: unsat)
+== 9. sampling in exact arithmetic (evidence only) ==
+OK    20000 samples: Q_2 <= -(17/14)p0 - p1 on p0,p1 <= 1/2, p3 <= 2/7
+
+49 checks, 0 failed
+ALL OK

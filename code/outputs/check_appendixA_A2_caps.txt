@@ -1,0 +1,13 @@
+$ python3 check_appendixA_A2_caps.py
+Part 1: 30 identities and all numerical comparisons of the proof hold
+Part 2 (i): 15 supports, 32 (support, active player) pairs: the cap follows in every case (z3 unsat); supports with a stage in the box X <= 4: 15
+Part 2 (ii): supports inside {0,1,3}: a <= 1/5 and s <= 1/3 follow (14 z3 checks)
+Part 2 (iii): H_1 >= -2 and odds >= 0 imply c <= 2/5 (z3 unsat)
+        b = 4/3 occurs at a stage with support {2} and X = (4,0,0,0): H = [4, 0, 0, -16/3]
+        in probabilities: Y = ['4/7', '-4/7', '0', '4/7']  Q = ['4/7', '-4/7', '0', '-12/7']
+Part 3: Q_1 at the corners of [0,1/2]x[0,4/7]x[0,2/7] (p0,p2,p3):
+         0, -4/7, -4/7, -64/49, -2, -9/7, -2/7, -39/49
+Part 3: Q_1 at the corners of [0,1/2]x[0,4/7]x[0,4/7] (p0,p2,p3):
+         0, -8/7, -4/7, -100/49, -2, -4/7, -2/7, -64/49
+Part 3: Q_0 at the corners of [0,1/2]x[0,4/7]x[0,4/7] (p1,p2,p3): 0, -16/7, 4/7, 4/7, 2, 6/7, 12/7, 68/49  max = 2
+ALL CHECKS PASSED

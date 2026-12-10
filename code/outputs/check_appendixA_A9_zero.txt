@@ -1,0 +1,115 @@
+$ python3 check_appendixA_A9_zero.py
+table agrees with the JSON file of the appendix: True
+PASS  H_0 at mark (0, 1)
+PASS  H_1 at mark (0, 1)
+PASS  H_2 at mark (0, 1)
+PASS  H_3 at mark (0, 1)
+PASS  H_0 at mark (0, 2)
+PASS  H_2 at mark (0, 2)
+PASS  H_1 at mark (0, 2)
+PASS  H_3 at mark (0, 2)
+PASS  H_0 at mark (0, 3)
+PASS  H_3 at mark (0, 3)
+PASS  H_1 at mark (1, 3)
+PASS  H_3 at mark (1, 3)
+PASS  H_0 at mark (1, 3)
+PASS  H_2 at mark (1, 3)
+PASS  H_0 at mark (0, 1, 3)
+PASS  H_1 at mark (0, 1, 3)
+PASS  H_3 at mark (0, 1, 3)
+PASS  H_0 at mark (0, 2, 3)
+PASS  H_2 at mark (0, 2, 3)
+PASS  H_3 at mark (0, 2, 3)
+PASS  H_1 at mark (0, 2, 3)
+PASS  Q_0 at mark (0, 1)
+PASS  Q_1 at mark (0, 1)
+PASS  Q_2 at mark (0, 1)
+PASS  Q_3 at mark (0, 1)
+PASS  Q_0 at mark (0, 2)
+PASS  Q_2 at mark (0, 2)
+PASS  Q_0 at mark (0, 3)
+PASS  Q_3 at mark (0, 3)
+PASS  Q_1 at mark (1, 3)
+PASS  Q_3 at mark (1, 3)
+PASS  Q_2 at mark (1, 3)
+PASS  Q_0 at mark (0, 1, 3)
+PASS  Q_1 at mark (0, 1, 3)
+PASS  Q_3 at mark (0, 1, 3)
+PASS  Q_2 at mark (0, 1, 3)
+PASS  Q_0 at mark (0, 2, 3)
+PASS  Q_2 at mark (0, 2, 3)
+PASS  Q_3 at mark (0, 2, 3)
+PASS  Q_3 at {0,2,3} is 4p0 - 3p2 + p0 p2, not + 2 p0 p2
+PASS  D_0 Q_0 = A_0
+PASS  D_1 Q_1 = A_1
+PASS  D_2 Q_2 = A_2
+PASS  D_3 Q_3 = A_3
+PASS  A_3 at s=0 is 4a - 3b + 2ab
+PASS  A_0 at s=0 is b - 4c + 4bc
+PASS  B_1 at s=0
+PASS  B_2 at b=0 is 3a(1-s)+3s-(3+a)c+(2-a)sc
+PASS  B_0 at a=b=0 is -s+3c-2sc
+PASS  B_3 at mark {0,1} is -a-2s
+PASS  B_1 at a=c=0 is -b; B_3 at a=c=s=0 is b
+PASS  {0,2,3}: X_0=X_2=0 gives b=7c/3, a=3c/(7+2c), X_3 = -c(151+14c)/(3(7+2c))
+PASS  {0,1,3}: H_1 = -2a-5c-ac
+PASS  4p0+p1-9p0p1 at p0=1/2 is 2 - (7/2) p1 (positive for p1 <= 1/2); at p0=0 it is p1
+PASS  Gamma_0 = B_0 + omega_0 A_0 equals the score of player 0
+PASS  F_0 = Gamma_0 prod(1-p_j)
+PASS  Gamma_1 = B_1 + omega_1 A_1 equals the score of player 1
+PASS  F_1 = Gamma_1 prod(1-p_j)
+PASS  Gamma_2 = B_2 + omega_2 A_2 equals the score of player 2
+PASS  F_2 = Gamma_2 prod(1-p_j)
+PASS  Gamma_3 = B_3 + omega_3 A_3 equals the score of player 3
+PASS  F_3 = Gamma_3 prod(1-p_j)
+PASS  Gamma_3 at s=0 is (b-a)(1-3c)+ac+2abc
+PASS  Gamma_2 at s=0 is 3a-3c-4ab-ac-3abc
+PASS  Gamma_2 at b=0 is B_2
+PASS  Gamma_2 at mark {0,2} is 3a-4ab
+PASS  Gamma_2 at mark {0,1} is 3a+3s-3as
+PASS  r({0}),r({1}),r({2}),r({3})
+PASS  r_1+r_2+r_3 on the four one-player sets is (0,1,0,0)
+PASS  r_0+r_2 on the four one-player sets is (3,2,-2,0)
+PASS  r_3 on the one-player sets is (-1,-2,1,0); r_2 is (3,3,0,-3)
+PASS  the eleven principal minors of size >= 2: {(0, 1): -2, (0, 2): 6, (0, 3): 3, (1, 2): 3, (1, 3): 6, (2, 3): 3, (0, 1, 2): 15, (0, 1, 3): 15, (0, 2, 3): 3, (1, 2, 3): 3, (0, 1, 2, 3): 3}
+PASS  all |r_i(S)| <= 4
+PASS  3 - 2k = 11/25 > 0 for k = 32/25
+PASS  5/(4-2a) <= 32/25 iff a <= 3/64; holds at a = 1/1000
+PASS  (5/6)(5-4s) >= 2 for s <= 1/1000
+PASS  5*(3/7) <= (5/6)*3
+PASS  (1-9A)/(2-9A) = (1-8a)/(2-7a) for A = a/(1+a)
+PASS  5(2-7a) - 2(5+a)(1-8a) = 43a + 16a^2
+PASS  (1-8a)/(2-7a) <= 1/2 iff 2-16a <= 2-7a
+PASS  5s - 7(s/2) = 3s/2
+PASS  B_2 at b=0, c = s/2: 3a(1-s) + s(3-a)/2 + (2-a)s^2/2
+PASS  dB_2/dc at b=0 is -(3+a)+(2-a)s
+PASS  5/(4-2a) <= 2500/1999 for a <= 1/1000
+PASS  1/(4(1-b)) <= 250/999 for b <= 1/1000
+PASS  3 - 7*250/999 > 0
+PASS  (250/999)(2500/1999) < 1
+PASS  X_2 - Y_2 at {0,2,3} is -7a+(3-2a)c+(4-p3)p0
+PASS  (1+c)A_3 + B_1 - (2/3)H_3 at s=0 equals Psi
+PASS  12(1-b) Psi at c = b/(4(1-b)) equals b(-7+13b)+a(-16+60b-2b^2)
+PASS  -7+13b < 0 and -16+60b-2b^2 < 0 for 0 <= b <= 1/1000
+PASS  D_1 = (1+c) D_3 at s = 0
+PASS  7(4p0+p1-9p0p1) - 2(4p0+3p1-5p0p1) = 20p0+p1-53p0p1
+PASS  {0,2}->{0,2,3}: b_D/a_D <= (1/3)(2500/1999)(7007/3999) = 17517500/23982003 < 3/4
+PASS  from {0,2}, b > a/2: budget (223/333 + 607/999) a = 1276/999 a < 3/2 a
+PASS  from {0,2}, b <= a/2: 38/15 < 3
+PASS  5/(2-5c) <= 1000/399 for c <= 1/1000
+PASS  3*(1000/399) <= 38/5
+PASS  (38/5)(1000/399)(3/7) < 9
+PASS  (5/6)(3/7) = 5/14 <= 3/7
+PASS  from {0,1},{0,1,3}: coefficients of a are negative (-165917/83250, -1843253/249750)
+PASS  from {0,1},{0,1,3}: budget (335/444 + 1703/3330) s = 8431/6660 s < 3/2 s
+PASS  (5/12) <= 3/7 and (1/3) <= 3/7
+PASS  printed bounds: 3kc/2-3 <= 19/25, (38/5)kc/2-9 <= 13/25, 19/25+13/25 = 32/25 < 3/2
+PASS  c < (32/25)(250/999) a < (2/5) a
+PASS  3 - 3*(2/5) - 4*eta - eta - 3*eta^2 > 0
+PASS  three coordinates: 3*4*2 = 24; two coordinates: 2*4*2 = 16
+PASS  H_1 = 0, H_3 = -4b, H_0 = 3b, H_2 = 0 at mark {0,2} with a = 0
+PASS  only player 1 active: B_2 = 3s, B_0 = -s, H_0 = 5s, H_1 = 0, H_3 = 3s, H_2 = -6s
+PASS  4p0+2p3-9p0p3 = 4p0(1-9p3/4)+2p3
+PASS  odds <= 1/1000 iff p <= 1/1001; 1/(1-p) <= 1000/999 for p <= 1/1000
+
+passed 111, failed 0

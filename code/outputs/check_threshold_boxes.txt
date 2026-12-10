@@ -1,0 +1,15 @@
+$ python3 check_threshold_boxes.py payoffs_201_2.json
+kappa = 9 ; box: a <= 1, s <= 1, b <= 4/3, c <= 2/5
+== (I) D [Phi(X) - Phi(Y)] - D (p_1 + p_1 p_2) >= 0
+OK   chart 0 (largest scaled odds: player 0): boxes 1, depth 0, Bernstein coefficients 162, smallest 7/2
+OK   chart 1 (largest scaled odds: player 1): boxes 1, depth 0, Bernstein coefficients 162, smallest 5/2
+OK   chart 2 (largest scaled odds: player 2): boxes 1, depth 0, Bernstein coefficients 162, smallest 64/9
+OK   chart 3 (largest scaled odds: player 3): boxes 1, depth 0, Bernstein coefficients 162, smallest 8/25
+== (II) the exit comparison
+OK   the matrix of u is positive definite (J^T S J = 151^2 W, minors 8, 23, 74)
+OK   u, both guards do not contain kappa; dF/dkappa = -(1+s)abc
+OK   chart 0: Phi(Y) >= 0: boxes 1; squared comparison: boxes 1 (closed by the inequality 1, by a guard 0), depth 0
+OK   chart 1: Phi(Y) >= 0: boxes 1; squared comparison: boxes 7 (closed by the inequality 3, by a guard 1), depth 3
+OK   chart 2: Phi(Y) >= 0: boxes 1; squared comparison: boxes 1 (closed by the inequality 1, by a guard 0), depth 0
+OK   chart 3: Phi(Y) >= 0: boxes 1; squared comparison: boxes 21 (closed by the inequality 8, by a guard 3), depth 8
+ALL OK

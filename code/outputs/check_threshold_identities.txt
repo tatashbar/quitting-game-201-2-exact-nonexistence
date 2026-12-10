@@ -1,0 +1,125 @@
+$ python3 check_threshold_identities.py payoffs_201_2.json
+== 1. The profile (1, 1, 1/2, 1/2)
+  player 0: quit 5/2, continue -2, difference 9/2
+  player 1: quit kappa/4 - 1/2, continue 7/4, difference kappa/4 - 9/4
+  player 2: quit -2, continue -2, difference 0
+  player 3: quit -1, continue -1, difference 0
+OK   differences are (9/2, (kappa-9)/4, 0, 0)
+OK     player 0 faces an opponent who quits with probability one
+OK     player 1 faces an opponent who quits with probability one
+OK     player 2 faces an opponent who quits with probability one
+OK     player 3 faces an opponent who quits with probability one
+== 2. How kappa enters
+OK   A_1^kappa - A_1 = kappa a b c
+OK   A_0, A_2, A_3 and all B_i do not contain kappa
+OK   H_1^kappa = 2a(b-1) - c(5 + a + 6b + (8-kappa)ab)
+OK   Q_1^kappa - Q_1 = kappa p0 p2 p3
+OK   Q_0, Q_2, Q_3 and the continue rewards do not contain kappa
+OK   H_0
+OK   H_2
+OK   H_3
+OK   A_1^kappa
+OK   largest reward of player 1 outside the changed entry is 4; rewards of player 1 without own quit <= 4
+== 3. Patterns with a player who quits with probability one (0 never, 1 mixes, 2 probability one)
+OK   65 patterns
+  survivors of the sign test for kappa = 0      : ['1022', '2110', '2111', '2211']
+  survivors of the sign test on 0 <= kappa < 8  : ['1022', '2110', '2111', '2211']
+  survivors of the sign test on 0 <= kappa <= 9 : ['1022', '1112', '2110', '2111', '2211']
+OK   60 patterns are contradictory by the sign of one row on [0,9]; five remain
+OK   61 on [0,8); four remain
+OK   61 at kappa = 0
+  pattern 1022
+     E_0 = 0   (status 1)
+     E_1 = a*kappa - 8*a - 6   (status 0)
+     E_2 = 3 - 2*a   (status 2)
+     E_3 = 2*a - 4   (status 2)
+  pattern 1112
+     E_0 = 3*b*s + 6*s - 7   (status 1)
+     E_1 = a*b*kappa - 8*a*b - a - 6*b - 5   (status 1)
+     E_2 = -a*s - 2*a + 2*s + 3   (status 1)
+  pattern 2110
+     E_1 = 2*b - 2   (status 1)
+     E_2 = s - 7   (status 1)
+     E_3 = 4*b*s + 2*b - 4*s + 5   (status 0)
+  pattern 2111
+     E_1 = b*c*kappa - 8*b*c + 2*b - c - 2   (status 1)
+     E_2 = -c*s - 2*c + s - 7   (status 1)
+     E_3 = 4*b*s + 2*b - 4*s + 5   (status 1)
+  pattern 2211
+     E_0 = 3*b*c + 4*b + 6*c + 5   (status 2)
+     E_1 = b*c*kappa - 8*b*c + 2*b - c - 2   (status 2)
+     E_2 = 1 - c   (status 1)
+     E_3 = 4*b - 4   (status 1)
+OK   1022: E_2 = 3 - 2a
+OK   1022: E_3 = -4 + 2a
+OK   2110: E_1 = -2 + 2b
+OK   2110: E_2 = -7 + s
+OK   2110: E_3 = 5 - 4s + 2b + 4sb
+OK   2110: E_3 = 7 at s = 7, b = 1
+OK   2111: E_1 = 2(b-1) - c(1 + (8-kappa) b)
+OK   2111: E_3 = 5 + 2b + 4s(b-1)
+OK   1112: E_2 = 3 + 2s - a(2 + s)
+OK   1112: E_1 = -5 - a - 6b + (kappa-8)ab
+OK   2211: E_2 = 1 - c
+OK   2211: E_3 = -4 + 4b
+OK   2211: E_1 at b = c = 1 is kappa - 9
+OK   2211: E_0 at b = c = 1 is 18
+== 4. Caps at a stage with mark {0,1,2,3}
+OK   H_0 - [s(5+6c) - 7c] = 3b + 4sb + 3sbc
+OK   H_2 = -a[7 - s + c(2+s)] - 6s + c(3+2s)
+OK   (14+32c)(2+c) - 6c(35+12c) = 28 - 132c - 40c^2
+OK   28 - 132c - 40c^2 < 0 at c = 2/5 and decreasing for c >= 0
+OK   H_1^kappa = -5c - a(2+c) + b[2a - 6c + (kappa-8)ac]
+OK   (4+7c)/(5+6c) at c = 2/5 is 34/37; increasing
+OK   H_2 = -a(7+2c) + 3c + s[a(1-c) - 6 + 2c]
+OK   (7/3+3c)/(7+2c) at c = 2/5 is 53/117, at c = 1/4 is 37/90; increasing
+OK   H_3 = 5a - b(4-2a) + s(3-4a)(1-b)
+OK   (5a + 8/7)/(4 - 2a) at a = 37/90 is 2015/2002 < 4/3
+OK   -H_1^kappa at c = 2/5 is 2 + (12/5)(a + b - ab) + ((9-kappa)/5)(2ab)... exact form
+OK   coefficient of c in -H_1^kappa
+== 5. Sign of the payoff from quitting of player 1
+OK   A_1 at a = 0
+OK   A_1 at a = 1
+OK   at a = 1, kappa = 9, b = 4/3, c = 2/5 the value is -2/5
+OK   A_1 is affine in a
+== 6. Sign of the next value of player 1
+OK   bracket - (6+5b) = (1-a)(b-1)
+OK   Q_0 <= 2 for p1 <= 1/2, p2, p3 <= 4/7 (corners)
+   max of Q_0 over the corners: 2
+OK   H_0 - (3b - 7c) has nonnegative coefficients
+OK   3 - 14/33 > 2
+OK   H_2 = -a(7 + 2c - s + cs) - s(6 - 2c) + 3c
+OK   Q_2 = 0 when p0 = p1 = 0
+OK   H_1 at a = 0
+== 7. A {0}-date is not followed by a {0,1,2,3}-date; a {0,1,2,3}-date is not followed by a {0}-date
+OK   support {0}: H_1 = -2a, H_3 = 5a, H_0 = 0
+OK   support {0} in probabilities: Q = (0, -4p, -4p, 4p)
+OK   A_0 = 0 reads 4c = 4s(1+c) + b(1+4c) + 2sb
+OK   G affine in a
+OK   C_0
+OK   C_1
+OK   s-bracket of C_1 < 0 for b <= 8/13, c <= 2/5, kappa <= 9
+OK   -12 + 8b + 15c + 3bc < 0 at b = 8/13, c = 2/5
+   value: -22/65
+OK   2H_1 + 3H_2 + 5H_3
+== 8. The set K*: the three places with all four players
+OK   H_1 + H_2
+OK   2*37/27 < 9 and 74/27 < 5
+OK   H_2 + (3/5)H_1
+OK   -7 + 1 - 6/5 + (6/5)(37/27) < 0 and -6 + 74/27 < 0
+OK   -(20/27) + 6 = 142/27 > 5
+OK   coefficient of b in H_3 is negative at the corners of [0,1]^2
+== 9. The date with all four players active as a receiver
+OK   Phi(X)
+OK   (4a+3s) D_2 + A_2 has nonnegative coefficients
+OK   d/dkappa [D (Phi(X) - Phi(Y))] = -abc(1+s)(D_1 - 1)
+OK   the cone quantity at a date of R does not contain kappa
+OK   D Phi(Y) = -(1+s)A_1 - (1+b)A_2 - (1+c)A_3; derivative in kappa = -(1+s)abc
+== 10. Appendix A: limit stages with mark {0,1,2,3} and a ghost player 1 (s = 0)
+OK   s = 0: H_0 = 3b - 7c
+OK   s = 0: H_2 = -7a + c(3 - 2a)
+OK   c = 0: H_0 = 5s + 3b + 4sb, H_1 = 2a(b-1), H_2 = -7a - 6s + as
+OK   b = 0: H_1 does not contain kappa
+OK   a = s = 0: H_3 = -4b
+OK   3/7 > 2/5 and 7/3 > 2/15
+ALL OK

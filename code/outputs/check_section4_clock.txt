@@ -1,0 +1,4 @@
+$ python3 check_section4_clock.py
+OK   clock, chart largest=z0  [boxes 73, leaves 37 (by condition: [27, 10, 0, 0]), depth 10]
+OK   clock, chart largest=z2  [boxes 39, leaves 20 (by condition: [15, 5, 0, 0]), depth 9]
+240*98/9 = 7840/3 <= 2700
