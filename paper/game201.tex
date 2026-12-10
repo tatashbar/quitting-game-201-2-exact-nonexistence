@@ -40,11 +40,14 @@
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\Prm}{\mathrm{Pr}}
 
-\title{Game 201/2: Exact Nonexistence\\ and the Unattained Zero-Regret Infimum}
+\title{Game 201/2: Exact Nonexistence\\ and the Unattained Zero-Regret Infimum\thanks{This paper is Part~3 of a series on undiscounted quitting games. Part~1: \emph{A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games}, \href{https://doi.org/10.5281/zenodo.25037246}{doi:10.5281/zenodo.25037246}. Part~2: \emph{Logarithmic-Period Approximation in Tournament Quitting Games}, \href{https://doi.org/10.5281/zenodo.25039623}{doi:10.5281/zenodo.25039623}. Part~4: \emph{Robust Nonattainment of Nash Equilibrium in a Four-Player Quitting Game}, \href{https://doi.org/10.5281/zenodo.25067942}{doi:10.5281/zenodo.25067942}. Three further parts are in preparation: a note on finite-horizon bounds for the regret, a paper on logarithmic periods and an exact equilibrium boundary in cyclic games, and a paper on approximate equilibria in fifteen four-player games. Each part can be read on its own. The current list of parts, with a link to the repository of each (paper, programs and saved outputs), is at \url{https://github.com/tatashbar/tatashbar/blob/main/REPOSITORIES.md} (section Quitting games).}}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version v1.0, 10 December 2026}
+\date{Version v1.1, 10 December 2026}
 
+\makeatletter
+\renewcommand{\@fnsymbol}[1]{\ensuremath{\ifcase#1\or *\or \dagger\or \ddagger\else\@ctrerr\fi}}
+\makeatother
 \begin{document}
 \lefthyphenmin=2 \righthyphenmin=3
 \maketitle
@@ -1817,6 +1820,8 @@ attained by player $0$ at the opening date of the stretch of player $2$. Both nu
 \textbf{Limits:} The limits are listed in Section~\ref{sec:limits}. In short: the results are about one table and one of its entries, and no other game is classified; the equilibria excluded are exact and in independent strategies, without correlation or public signals; the proof of nonexistence is computer-assisted and specific to this table; no positive lower bound on regret is claimed; and the existence of approximate equilibria is not the contribution: what Theorem~\ref{thm:approx} adds is the explicit periodic profile and the bound on its regret.
 
 {\sloppy\textbf{Programs and saved outputs:} The programs are at \url{https://github.com/tatashbar/quitting-game-201-2-exact-nonexistence}, in the folder \texttt{code}; the file \texttt{code/README.md} gives the command of each program, and the saved outputs are in the folder \texttt{code/outputs}. Appendix~\ref{app:code} lists the computer-assisted steps and the programs for each.\par}
+
+\textbf{Changes from version 1.0:} A footnote on the title names the series of which this paper is a part and the other parts. No statement, proof, number or program was changed.
 
 \begin{thebibliography}{99}
 \providecommand{\doi}[1]{doi: \href{https://doi.org/#1}{\nolinkurl{#1}}}
