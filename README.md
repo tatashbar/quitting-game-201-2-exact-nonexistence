@@ -22,7 +22,7 @@ doi:10.5281/zenodo.25080673. Further parts are in preparation. Each part can be 
 parts, with a link to the repository of each (paper, programs and saved outputs), is at
 https://github.com/tatashbar/tatashbar/blob/main/REPOSITORIES.md (section Quitting games).
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.25059070 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25068367 . Version 1.0: https://doi.org/10.5281/zenodo.25059071 .
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25059070 (all versions). Version 1.2: https://doi.org/10.5281/zenodo.25107942 . Version 1.1: https://doi.org/10.5281/zenodo.25068367 . Version 1.0: https://doi.org/10.5281/zenodo.25059071 .
 
 
 ## What this is
