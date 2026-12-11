@@ -1,6 +1,6 @@
 # Game 201/2: Exact Nonexistence and the Unattained Zero-Regret Infimum
 
-Tohid Atashbar. Version v1.1, 10 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.2, 11 December 2026. Not yet peer reviewed.
 
 Series. This paper is Part 3 of a series on undiscounted quitting games. Part 1:
 [A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate),
@@ -59,11 +59,16 @@ nonexistence part of the third, is computer-assisted: several steps are finite c
 arithmetic or in interval arithmetic with rational endpoints, among them covers in which 14,995, 20,535, 3,843
 and 117 boxes are examined; these cannot be checked by hand. The bound of the second result also rests on a
 computation (Lemma 6.2 of the paper): the location of one root of a polynomial of degree 13 and the
-verification of finitely many strict inequalities on an interval around it, both in exact rational arithmetic. The existence of approximate equilibria is not the contribution: subject
-to a finite verification described in the paper, which rests on the output of a solver, the game is an escape
-game in the sense of Simon (2007), for which approximate equilibria are known to exist. What is proved is the
+verification of finitely many strict inequalities on an interval around it, both in exact rational arithmetic. The existence of approximate equilibria, and of periodic ones, is not the contribution: subject
+to finite verifications described in the paper, it follows from Propositions 2.2 to 2.4 of Solan and Vieille (2001)
+and from the escape-game theorem of Simon (2007). What is proved is the
 explicit periodic profile, its period and the bound on its regret; the period is of order 1/epsilon for regret
 epsilon and is not claimed to be the smallest possible. No positive lower bound on regret is claimed.
+
+Changes from version 1.1. The description of the results of Solan and Vieille (2001) and of the definition of
+an escape game of Simon (2007) in Section 2 is corrected, and the existence of periodic approximate equilibria of
+game 201/2 is credited to Solan and Vieille. The program `code/check_sv_condition.py`, which verifies the condition
+of Solan and Vieille used in Section 2, is added, with its saved output. No theorem, proof or number was changed.
 
 Changes from version 1.0. A footnote on the title names the series of which this paper is a part and the other
 parts. No statement, proof, number or program was changed.

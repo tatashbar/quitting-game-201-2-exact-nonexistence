@@ -1,0 +1,111 @@
+$ python3 check_sv_condition.py
+game 201/2, Table 1 in raw units (payoff 0 for every player if nobody ever quits):
+    {0} 1 -1 4 0
+    {1} 0 1 4 -1
+    {0,1} 5 -3 -2 1
+    {2} -1 0 1 2
+    {0,2} 2 2 -3 1
+    {1,2} -1 0 -2 1
+    {0,1,2} 3 4 -1 -1
+    {3} 4 4 -2 1
+    {0,3} -3 5 0 5
+    {1,3} -1 -1 3 2
+    {0,1,3} 5 4 0 -3
+    {2,3} 5 3 1 -2
+    {0,2,3} 5 5 -2 3
+    {1,2,3} -2 -3 5 -2
+    {0,1,2,3} 1 -3 -1 3
+payoff of each player from quitting alone: 1 1 1 1
+A.1 (every player receives 1 from quitting alone): True
+A.2 (no player receives more than 1 from a quitting set that contains it): False ; exceptions: 12 ; for instance player 0, set {0,1}, payoff 5
+rho = 2 max|r| = 10 ; W = {w in [-10,10]^4 : w^j <= 1 for some j}
+normalized units (raw minus 1): w' = w - 1 in [-11, 9]^4 with w'_j <= 0 for some j
+polynomials a_i, c_i, pi_i agree with direct evaluation at 50 rational points: OK
+  pattern 000M : boxes examined 8 ; final cover 8 ; open 0
+  pattern 0001 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 00M0 : boxes examined 8 ; final cover 8 ; open 0
+  pattern 00MM : boxes examined 16 ; final cover 16 ; open 0
+  pattern 00M1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0010 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 001M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0011 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0M00 : boxes examined 8 ; final cover 8 ; open 0
+  pattern 0M0M : boxes examined 16 ; final cover 16 ; open 0
+  pattern 0M01 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0MM0 : boxes examined 16 ; final cover 16 ; open 0
+  pattern 0MMM : boxes examined 24 ; final cover 24 ; open 0
+  pattern 0MM1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0M10 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0M1M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0M11 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0100 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 010M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0101 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 01M0 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 01MM : boxes examined 1 ; final cover 1 ; open 0
+  pattern 01M1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0110 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 011M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 0111 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M000 : boxes examined 8 ; final cover 8 ; open 0
+  pattern M00M : boxes examined 16 ; final cover 16 ; open 0
+  pattern M001 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M0M0 : boxes examined 16 ; final cover 16 ; open 0
+  pattern M0MM : boxes examined 24 ; final cover 24 ; open 0
+  pattern M0M1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M010 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M01M : boxes examined 1 ; final cover 1 ; open 0
+  pattern M011 : boxes examined 1 ; final cover 1 ; open 0
+  pattern MM00 : boxes examined 16 ; final cover 16 ; open 0
+  pattern MM0M : boxes examined 380 ; final cover 202 ; open 0
+  pattern MM01 : boxes examined 1 ; final cover 1 ; open 0
+  pattern MMM0 : boxes examined 24 ; final cover 24 ; open 0
+  pattern MMMM : boxes examined 522 ; final cover 277 ; open 0
+  pattern MMM1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern MM10 : boxes examined 1 ; final cover 1 ; open 0
+  pattern MM1M : boxes examined 5 ; final cover 3 ; open 0
+  pattern MM11 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M100 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M10M : boxes examined 1 ; final cover 1 ; open 0
+  pattern M101 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M1M0 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M1MM : boxes examined 1 ; final cover 1 ; open 0
+  pattern M1M1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M110 : boxes examined 1 ; final cover 1 ; open 0
+  pattern M11M : boxes examined 1 ; final cover 1 ; open 0
+  pattern M111 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1000 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 100M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1001 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 10M0 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 10MM : boxes examined 1 ; final cover 1 ; open 0
+  pattern 10M1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1010 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 101M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1011 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1M00 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1M0M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1M01 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1MM0 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1MMM : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1MM1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1M10 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1M1M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1M11 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1100 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 110M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1101 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 11M0 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 11MM : boxes examined 1 ; final cover 1 ; open 0
+  pattern 11M1 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1110 : boxes examined 1 ; final cover 1 ; open 0
+  pattern 111M : boxes examined 1 ; final cover 1 ; open 0
+  pattern 1111 : boxes examined 1 ; final cover 1 ; open 0
+patterns 80 ; covers 321 ; boxes of the final covers by kind (q: box of quit probabilities, s: scaled box near q = 0) and certificate:
+    q combo 70
+    q equality-fails 8
+    q nonstrict-fails 112
+    q pos-fails 428
+    s pos-fails 128
+boxes examined 1171 ; boxes of the final covers 746 ; open boxes 0
+PROVED: for every w in [-10,10]^4 with w^j <= 1 for some j, every Nash equilibrium of G(w) other than joint continuation has a player who quits with positive probability and receives at most 1 (raw units); hence condition (ii) of Proposition 2.2 of Solan and Vieille (2001) holds for game 201/2.
