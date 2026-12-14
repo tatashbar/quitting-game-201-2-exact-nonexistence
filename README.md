@@ -1,6 +1,6 @@
 # Game 201/2: Exact Nonexistence and the Unattained Zero-Regret Infimum
 
-Tohid Atashbar. Version v1.2, 11 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.3, 14 December 2026. Not yet peer reviewed.
 
 Series. This paper is Part 3 of a series on undiscounted quitting games. Part 1:
 [A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate),
@@ -65,9 +65,15 @@ and 117 boxes are examined; these cannot be checked by hand. The bound of the se
 computation (Lemma 6.2 of the paper): the location of one root of a polynomial of degree 13 and the
 verification of finitely many strict inequalities on an interval around it, both in exact rational arithmetic. The existence of approximate equilibria, and of periodic ones, is not the contribution: subject
 to finite verifications described in the paper, it follows from Propositions 2.2 to 2.4 of Solan and Vieille (2001)
-and from the escape-game theorem of Simon (2007). What is proved is the
-explicit periodic profile, its period and the bound on its regret; the period is of order 1/epsilon for regret
+and from the escape-game theorem of Simon (2007). The existence of approximate equilibria also follows, without
+any finite verification, from a later theorem of Schiffner (2026); that theorem does not give periodic ones. What is
+proved is the explicit periodic profile, its period and the bound on its regret; the period is of order 1/epsilon for regret
 epsilon and is not claimed to be the smallest possible. No positive lower bound on regret is claimed.
+
+Changes from version 1.2. The passages on the existence of approximate equilibria, in the abstract (one new
+sentence) and in Section 2 of the paper, now mention a theorem of Schiffner (2026), which gives approximate
+equilibria in every quitting game, though not periodic ones. The reference list has three new entries. No
+theorem, proof, number or program was changed.
 
 Changes from version 1.1. The description of the results of Solan and Vieille (2001) and of the definition of
 an escape game of Simon (2007) in Section 2 is corrected, and the existence of periodic approximate equilibria of
